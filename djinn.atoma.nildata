@@ -2,7 +2,7 @@ nildata 1
 object
   schema is "djinn.project.v1"
   name is "atoma"
-  version is "v1-rc.1"
+  version is "v1-rc.2"
   tags is an array
     item is "freestanding"
     item is "ny"
@@ -13,6 +13,8 @@ object
     item is "logs"
   end array
   build is an object
+    versionFile is "version"
+    licenseFile is "license"
     output is "djinn-void"
     install is "djinn-runtime"
     inSourceDebug is "code"
